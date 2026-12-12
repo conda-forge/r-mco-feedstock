@@ -3,7 +3,7 @@
 
 package:
   name: r-mco
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8288e99159a541855bd286baf586e61201e286dfd244080aef128871b1699ea2
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
